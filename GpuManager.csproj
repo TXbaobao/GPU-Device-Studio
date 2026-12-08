@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <LangVersion>latest</LangVersion>
+    <Nullable>annotations</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <!-- 图标由 Assets/make_icon.py 生成；缺失时跳过，不影响编译 -->
+    <ApplicationIcon Condition="Exists('Assets\app.ico')">Assets\app.ico</ApplicationIcon>
+    <RootNamespace>GpuManager</RootNamespace>
+    <AssemblyName>GpuManager</AssemblyName>
+    <Version>1.0.0</Version>
+    <FileVersion>1.0.0.0</FileVersion>
+    <Product>GPU Device Studio</Product>
+    <Company>GPU Device Studio</Company>
+    <Description>Modern Windows GPU display-name manager</Description>
+    <Copyright>Copyright (c) 2026 TXbaobao</Copyright>
+    <RepositoryUrl>https://github.com/TXbaobao/GPU-Device-Studio</RepositoryUrl>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+
+    <!-- 零依赖：使用 Windows 10/11 自带的 .NET Framework 4.8，产物约 400 KB -->
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- JSON 序列化使用框架自带的 System.Runtime.Serialization，无外部依赖 -->
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Drawing" />
+  </ItemGroup>
+
+</Project>

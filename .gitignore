@@ -1,0 +1,17 @@
+# 构建产物
+bin/
+obj/
+
+# 图标预览由 Assets/make_icon.py 生成，不入库（app.ico 本身入库，保证 clone 即可构建）
+Assets/preview_*.png
+
+# IDE / 编辑器
+.vs/
+*.user
+*.suo
+.idea/
+.vscode/
+
+# 打包临时文件
+*.zip
+*.7z

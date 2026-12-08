@@ -1,0 +1,35 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=System.Runtime">
+
+    <sys:String x:Key="ThemeKey">Dark</sys:String>
+
+    <LinearGradientBrush x:Key="WindowBrush" StartPoint="0,0" EndPoint="1,1">
+        <GradientStop Color="#182030" Offset="0" />
+        <GradientStop Color="#11151E" Offset="0.55" />
+        <GradientStop Color="#0E1119" Offset="1" />
+    </LinearGradientBrush>
+    <SolidColorBrush x:Key="SurfaceBrush" Color="#1B2230" />
+    <SolidColorBrush x:Key="SurfaceAltBrush" Color="#242D3D" />
+    <SolidColorBrush x:Key="BorderBrush" Color="#37435A" />
+    <SolidColorBrush x:Key="HighlightBrush" Color="#33FFFFFF" />
+    <SolidColorBrush x:Key="PrimaryTextBrush" Color="#EEF3FA" />
+    <SolidColorBrush x:Key="SecondaryTextBrush" Color="#AAB7CA" />
+    <SolidColorBrush x:Key="MutedTextBrush" Color="#78869B" />
+    <SolidColorBrush x:Key="AccentBrush" Color="#5B8CFF" />
+    <SolidColorBrush x:Key="AccentHoverBrush" Color="#7BA2FF" />
+    <LinearGradientBrush x:Key="AccentGradientBrush" StartPoint="0,0" EndPoint="0,1">
+        <GradientStop Color="#4E7EF0" Offset="0" />
+        <GradientStop Color="#3255C4" Offset="1" />
+    </LinearGradientBrush>
+    <SolidColorBrush x:Key="SuccessBrush" Color="#35C88A" />
+    <SolidColorBrush x:Key="WarningBrush" Color="#F0B34A" />
+    <SolidColorBrush x:Key="DangerBrush" Color="#F06A73" />
+    <SolidColorBrush x:Key="DangerSoftBrush" Color="#33202A" />
+    <SolidColorBrush x:Key="DangerBorderBrush" Color="#5E2F3A" />
+    <SolidColorBrush x:Key="DangerHoverBrush" Color="#45252F" />
+    <SolidColorBrush x:Key="NvidiaBrush" Color="#8BC53F" />
+    <SolidColorBrush x:Key="AmdBrush" Color="#EF6B60" />
+    <SolidColorBrush x:Key="IntelBrush" Color="#6AA9F0" />
+    <SolidColorBrush x:Key="SelectionBrush" Color="#263A5E" />
+</ResourceDictionary>
