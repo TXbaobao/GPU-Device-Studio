@@ -21,10 +21,14 @@
     <RepositoryUrl>https://github.com/TXbaobao/GPU-Device-Studio</RepositoryUrl>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
 
-    <!-- 零依赖：使用 Windows 10/11 自带的 .NET Framework 4.8，产物约 400 KB -->
+    <!-- 零依赖：使用 Windows 10/11 自带的 .NET Framework 4.8 -->
     <DebugType>none</DebugType>
     <DebugSymbols>false</DebugSymbols>
     <GenerateDocumentationFile>false</GenerateDocumentationFile>
+
+    <!-- 不再生成 GpuManager.exe.config：程序不读任何配置项，
+         CLR 4 会自动按目标框架加载，实测删除后自测与界面均正常 -->
+    <GenerateSupportedRuntime>false</GenerateSupportedRuntime>
   </PropertyGroup>
 
   <ItemGroup>
